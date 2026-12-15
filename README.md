@@ -1,45 +1,30 @@
-# Olá, eu sou o Gabriel Mota! 👋
+# Hi, I'm Gabriel Mota 👋
 
-Sou desenvolvedor e estudante de Ciência da Computação, com foco em desenvolvimento backend, estruturas de dados e arquitetura de sistemas. Tenho experiência com bancos de dados relacionais e em nuvem, e atualmente estou aprofundando meus estudos em concorrência (Threads) e sistemas operacionais de tempo real (FreeRTOS).
+I'm a Computer Science student at PUCPR and a Product Development intern at [Salvy](https://salvy.com.br), where I work on internal systems and automations. I like taking messy processes and turning them into systems, and data is what pulls me most.
 
-### 🛠️ Tecnologias e Ferramentas
+🌐 **[motabcc.vercel.app](https://motabcc.vercel.app)** · 📫 gmota.oficial@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/gabriel-mota1511/)
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,c,django,postgres,supabase,linux,git" alt="Minhas Habilidades" />
-</div>
+### 🚀 What I've built
 
-<br>
+| Project | What it is | Stack |
+|---|---|---|
+| **[Vcrox](https://vcrox.com.br)** | Scheduling, attendance and monthly reports for personal trainers. Live, validated with a real trainer. | React · TypeScript · Supabase · PWA |
+| **[ETL CVM](https://github.com/Motabcc/etl-corretoras-cvm-analytics)** | Pipeline on public brokerage data: from a local script to an automated flow with a dashboard. | Python · Pandas · n8n · Postgres · Power BI |
+| **CostDrip** | CLI that measures the cost of every AI API call and generates reports. *In progress.* | CLI |
+| **[MapReduce](https://github.com/Motabcc/mapreduce-hadoop-mrjob)** | Distributed processing exercises with Hadoop and mrjob. | Python · Hadoop |
 
-### 💻 Projetos e Estudos em Destaque
+### 🛠️ Tools I use
 
-* ☕ **[Estruturas de Dados em Java](https://github.com/Motabcc/Estrutura-de-Dados):** Implementações, algoritmos e estudos aprofundados das principais estruturas de dados utilizando a linguagem Java.
-* ⚙️ **[threads_pscf](https://github.com/Motabcc/Threads_PSCF):** Projetos e experimentos envolvendo concorrência, paralelismo e manipulação de threads.
-* ⏱️ **[freertos-estudos](https://github.com/Motabcc/BCC-SO):** Repositório dedicado aos meus estudos em FreeRTOS (Real-Time Operating System).
-* 🏥 **[Sistema de Suporte Clínico (SFX)](https://github.com/vMigliorini/Sistema-SXF):** Sistema voltado para a área da saúde.
+<img src="https://skillicons.dev/icons?i=ts,python,java,cpp,postgres,supabase,docker,linux,git,react&perline=10" alt="TypeScript, Python, Java, C++, Postgres, Supabase, Docker, Linux, Git, React" />
 
-<br>
+Also: SQL, n8n, Pandas, Power BI, hexagonal architecture and DDD at work. Learning: AWS, data engineering, unit testing, agents and RAG, plus Haskell and Prolog for fun.
 
-### 📈 Minhas Estatísticas
+### 📚 Right now
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Motabcc&theme=dark&background=0d1117&border=30363d&hide_border=false" alt="GitHub Streak" />
-</div>
+- Reading *Unit Testing* (Khorikov), one book at a time
+- Building CostDrip
+- Studying AWS and data engineering
 
-<br>
+---
 
-<div align="center">
-  <img src="https://img.shields.io/github/followers/Motabcc?logo=github&style=for-the-badge&color=23272d&labelColor=0d1117" alt="Seguidores" />
-  <img src="https://img.shields.io/github/stars/Motabcc?logo=github&style=for-the-badge&color=23272d&labelColor=0d1117" alt="Estrelas" />
-  <img src="https://img.shields.io/github/repos/Motabcc?logo=github&style=for-the-badge&color=23272d&labelColor=0d1117" alt="Repositórios" />
-</div>
-
-<br>
-
-### 📫 Como me encontrar
-
-<a href="mailto:gmota.oficial@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/gabriel-mota1511/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+<sub>🇧🇷 Estudante de Ciência da Computação na PUCPR e estagiário de Desenvolvimento de Produto na Salvy. Site em português: [motabcc.vercel.app/#pt](https://motabcc.vercel.app/#pt)</sub>
