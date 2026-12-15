@@ -11,7 +11,7 @@ I'm a Computer Science student at PUCPR and a Product Development intern at [Sal
 | **[Vcrox](https://vcrox.com.br)** | Scheduling, attendance and monthly reports for personal trainers. Live, validated with a real trainer. | React · TypeScript · Supabase · PWA |
 | **[ETL CVM](https://github.com/Motabcc/etl-corretoras-cvm-analytics)** | Pipeline on public brokerage data: from a local script to an automated flow with a dashboard. | Python · Pandas · n8n · Postgres · Power BI |
 | **CostDrip** | CLI that measures the cost of every AI API call and generates reports. *In progress.* | CLI |
-| **[MapReduce](https://github.com/Motabcc/mapreduce-hadoop-mrjob)** | Distributed processing exercises with Hadoop and mrjob. | Python · Hadoop |
+| **[Haskell league table](https://github.com/Motabcc/PLF-TabelaCampeonato-Haskell)** | Standings with tiebreakers and validated parsing of match results, with 40 tests. | Haskell |
 
 ### 🛠️ Tools I use
 
